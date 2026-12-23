@@ -7,7 +7,7 @@ from argparse import ArgumentParser
 
 
 DEFAULT_RWP = "https://cdn.jsdelivr.net/npm/replaywebpage@2.0.0"
-DEFAULT_DOMAIN = "https://sup.webrecorder.net/"
+DEFAULT_DOMAIN = "https://anotherblackarchivist.neocities.org/web-archives"
 
 
 def main(args=None):
