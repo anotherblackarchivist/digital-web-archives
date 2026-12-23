@@ -2,26 +2,26 @@
   "projects": [{
     "title": "Audre Lorde the Berlin Years",
     "author": "Dagmar Schultz",
-    "filename": "enchanting-the-desert.html",
+    "filename": "Audre-Lorde-Berlin.html",
     "thumbUrl": "./assets/al.jpg",
     "embed": {
-      "id": "etd",
-      "sourceUrl": "wacz/digital-audre-lorde-archive.wacz",
+      "id": "al",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fdigital-audre-lorde-archive.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true},
       "url": "https://www.audrelorde-theberlinyears.com/",
       "ts": "20170706223633"
     }
   },
   {
-    "title": "Filming Revolution",
-    "author": "Alisa Lebow",
-    "filename": "filming-revolution.html",
-    "thumbUrl": "./assets/fr.jpg",
+    "title": "blacklight",
+    "author": "DC Library",
+    "filename": "blacklight.html",
+    "thumbUrl": "./assets/bl.jpg",
     "embed": {
-      "id": "fr",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:kv106fw2233/fr.wacz",
-      "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https:\/\/filmingrevolution.supdigital.org/).*", "$1"]]},
-      "url": "https://filmingrevolution.supdigital.org/",
+      "id": "bl",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fblacklight.wacz#view=pages",
+      "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https:\/\/digdc.dclibrary.org/do/082956f8-d1e8-4351-8d91-f3cfd0f91ece).*", "$1"]]},
+      "url": "https://digdc.dclibrary.org/do/082956f8-d1e8-4351-8d91-f3cfd0f91ece",
       "ts": "20200511161857"
     }
   },
@@ -234,7 +234,5 @@
       "ts": "20241008165200"
     }
   }
-  }
   ]
-
-
+}
