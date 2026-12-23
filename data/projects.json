@@ -1,14 +1,14 @@
 {
   "projects": [{
-    "title": "Enchanting the Desert",
-    "author": "Nicholas Bauch",
+    "title": "Audre Lorde the Berlin Years",
+    "author": "Dagmar Schultz",
     "filename": "enchanting-the-desert.html",
-    "thumbUrl": "./assets/etd.jpg",
+    "thumbUrl": "./assets/al.jpg",
     "embed": {
       "id": "etd",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:pj930vw7523/etd.wacz",
+      "sourceUrl": "wacz/digital-audre-lorde-archive.wacz",
       "config": {"liveRedirectOnNotFound": true},
-      "url": "http://enchantingthedesert.com/console/",
+      "url": "https://www.audrelorde-theberlinyears.com/",
       "ts": "20170706223633"
     }
   },
