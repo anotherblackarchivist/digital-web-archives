@@ -26,17 +26,17 @@
     }
   },
   {
-    "title": "Black Quotidian",
-    "author": "Matthew F. Delmont",
-    "filename": "black-quotidian.html",
-    "thumbUrl": "./assets/bq.jpg",
+    "title": "Kyky Archives",
+    "author": "Kyky Archives",
+    "filename": "kyky-archives.html",
+    "thumbUrl": "./assets/ky.jpg",
     "hasText": true,
     "embed": {
-      "id": "bq",
+      "id": "ky",
       "sourceUrl": "https://stacks.stanford.edu/file/druid:rq867gk6622/bq.wacz",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"]]},
       "deepLink": true,
-      "url": "http://blackquotidian.supdigital.org/bq/overview",
+      "url": "https://www.kykyarchives.com/explore",
       "ts": "20200718001012"
     }
   },
