@@ -115,17 +115,17 @@
     }
   },
   {
-    "title": "Layered Lives",
-    "author": "Taylor Arnold, Courtney Rivard, and Lauren Tilton",
-    "filename": "layered-lives.html",
-    "thumbUrl": "./assets/ll.jpg",
+    "title": "Houston LGBT History",
+    "author": "",
+    "filename": "houston-lgbt-history.html",
+    "thumbUrl": "./assets/hlh.jpg",
     "hasText": false,
     "embed": {
-      "id": "ll",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:jm374kc0685/ll.wacz",
+      "id": "hlh",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fhouston-LGBT-history.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https:\/\/layeredlives.supdigital.org/).*", "$1"]]},
       "deepLink": true,
-      "url": "https://layeredlives.supdigital.org",
+      "url": "https://houstonlgbthistory.org/black.html",
       "ts": "20230207002827"
     }
   },
