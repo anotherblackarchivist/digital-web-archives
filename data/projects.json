@@ -71,46 +71,46 @@
     }
   },
   {
-    "title": "The Chinese Deathscape",
-    "author": "Thomas S. Mullaney, ed.",
-    "filename": "the-chinese-deathscape.html",
-    "thumbUrl": "./assets/tcd.jpg",
+    "title": "{B/qKC}",
+    "author": "Nasir Anthony Montalvo",
+    "filename": "bqkc.html",
+    "thumbUrl": "./assets/bqkc.jpg",
     "hasText": true,
     "embed": {
-      "id": "tcd",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:pg355vp4268/tcd2.wacz",
+      "id": "bqkc",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fbqkc.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["http:\/\/a.tile.openstreetmap.org\/(.*)", "https://a.tile.openstreetmap.org/$1"], ["https?:\/\/[bc].tiles.wmflabs.org\/(.*)", "http://a.tiles.wmflabs.org/$1"]]},
       "deepLink": true,
-      "url": "http://chinesedeathscape.supdigital.org/",
+      "url": "https://bqkc.1800nasi.net/",
       "ts": "202006025095310"
     }
   },
   {
-    "title": "Feral Atlas",
-    "author": "Anna L. Tsing, Jennifer Deger, Alder Keleman Saxena, and Feifei Zhou, eds.",
-    "filename": "feral-atlas.html",
-    "thumbUrl": "./assets/fa.jpg",
+    "title": "Haringey Vanguard Archive",
+    "author": "",
+    "filename": "haringey-vanguard-archive.html",
+    "thumbUrl": "./assets/hva.jpg",
     "embed": {
-      "id": "fa",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:qj089fs5316/fa.wacz",
+      "id": "hva",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2FHaringey-vanguard-archive.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": false, "fuzzy": [["(https:\/\/feralatlas.supdigital.org/).*", "$1"]]},
       "deepLink": true,
-      "url": "https://feralatlas.supdigital.org/",
+      "url": "https://www.hqbh.co.uk/archives/",
       "ts": "20210416010824"
     }
   },
   {
-    "title": "Shadow Plays",
-    "author": "Massimo Riva",
-    "filename": "shadow-plays.html",
-    "thumbUrl": "./assets/sp.jpg",
+    "title": "Black Feminisms",
+    "author": "Dr. Melissa Brown",
+    "filename": "black-feminisms.html",
+    "thumbUrl": "./assets/bf.jpg",
     "hasText": true,
     "embed": {
-      "id": "sp",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:jy040sq1372/sp.wacz",
+      "id": "bf",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fblack-feminisms.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"]]},
       "deepLink": true,
-      "url": "https://shadow-plays.supdigital.org/sp/toc",
+      "url": "https://blackfeminisms.com/",
       "ts": "20200719033645"
     }
   },
