@@ -130,17 +130,17 @@
     }
   },
   {
-    "title": "Transmedia Stories",
-    "author": "Patrick Jagoda with Ireashia Bennett and Ashlyn Sparrow",
-    "filename": "transmedia-stories.html",
-    "thumbUrl": "./assets/tm.jpg",
+    "title": "Black Girl Narrative",
+    "author": "",
+    "filename": "black-girl-narrative.html",
+    "thumbUrl": "./assets/bgn.jpg",
     "hasText": false,
     "embed": {
-      "id": "tm",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:jf302kz7177/ts.wacz",
+      "id": "bgn",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fblack-girl-narrative.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": false, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"]]},
       "deepLink": true,
-      "url": "https://transmediastories.supdigital.org/ts/custom-contents",
+      "url": "https://www.blackgirlnarrative.com/",
       "ts": "20230816035522"
     }
   },
