@@ -33,7 +33,7 @@
     "hasText": true,
     "embed": {
       "id": "ky",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:rq867gk6622/bq.wacz",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fkyky-archives.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"]]},
       "deepLink": true,
       "url": "https://www.kykyarchives.com/explore",
@@ -41,32 +41,32 @@
     }
   },
   {
-    "title": "When Melodies Gather",
-    "author": "Samuel Liebhaber",
-    "filename": "when-melodies-gather.html",
-    "thumbUrl": "./assets/wmg.jpg",
+    "title": "Letterboxd: Every Black Queer Film",
+    "author": "Samara",
+    "filename": "letterboxd.html",
+    "thumbUrl": "./assets/le.jpg",
     "hasText": true,
     "embed": {
-      "id": "wmg",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:yg504wh6319/yg504wh6319_wmg.wacz",
+      "id": "le",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fletterboxd.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"]]},
       "deepLink": true,
-      "url": "http://whenmelodiesgather.supdigital.org/wmg/introductory-page",
+      "url": "https://letterboxd.com/samarah/list/every-black-queer-film-i-can-find-in-chronological/",
       "ts": "20200719033645"
     }
   },
   {
-    "title": "Constructing the Sacred",
-    "author": "Elaine A. Sullivan",
-    "filename": "constructing-the-sacred.html",
-    "thumbUrl": "./assets/cts.jpg",
+    "title": "Blackberry Zine Collective",
+    "author": "Didi Cook-Creek, Kennedy McDaniel, and momo a.h. mullings",
+    "filename": "blackberry-zine-collective.html",
+    "thumbUrl": "./assets/bzc.jpg",
     "hasText": true,
     "embed": {
-      "id": "cts2",
-      "sourceUrl": "https://stacks.stanford.edu/file/druid:yj995wy0505/cts.wacz",
+      "id": "bzc",
+      "sourceUrl": "https://replayweb.page/?source=file%3A%2F%2Fblackberry-zine-collective.wacz#view=pages",
       "config": {"liveRedirectOnNotFound": true, "fuzzy": [["(https?:\/\/.+)[?]path=.*", "$1"], ["(https?:\/\/.+)\\.\\d+", "$1"], ["http:\/\/.*external[?]link=(http[^&]+)&.*$", "$1"]]},
       "deepLink": true,
-      "url": "http://constructingthesacred.supdigital.org/cts/introduction",
+      "url": "https://www.instagram.com/blackberryzinecollective/",
       "ts": "20200720015059"
     }
   },

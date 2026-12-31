@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Letterboxd: Every Black Queer Film</title>
+    <script src="https://cdn.jsdelivr.net/npm/replaywebpage@2.0.0/ui.js"></script>
+    <link href="./assets/styles.css" rel="stylesheet"/>
+    <link rel="shortcut icon" href="./assets/stanford_up_favicon.png">
+    <link rel="apple-touch-icon" href="./assets/stanford_up_favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    <header>
+      <div class="heading">
+        <div class="title">Letterboxd: Every Black Queer Film</div>
+        <div class="author">Samara</div>
+        <span class="subtitle">Web Archive</span>
+      </div>
+      <div class="container"><span class="logo"><img src="./assets/bqda-logo.svg"></span><span class="colophon"><img src="./assets/stanford_up_logo.svg" width="50" height="50"></span></div>
+    </header>
+    <replay-web-page
+      coll="le"
+      config='{"fuzzy": [["(https?://.+)[?]path=.*", "$1"], ["(https?://.+)\\.\\d+", "$1"]], "liveRedirectOnNotFound": false}'
+      replayBase="./replay/"
+      deepLink="true"
+      noSandbox="true"
+      source="https://replayweb.page/?source=file%3A%2F%2Fletterboxd.wacz#view=pages"
+      liveRedirectOnNotFound="true"
+      url="https://letterboxd.com/samarah/list/every-black-queer-film-i-can-find-in-chronological/"
+      ts="20240801141900">
+    </replay-web-page>
+  </body>
+</html>

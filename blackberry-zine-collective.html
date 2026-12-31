@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Blackberry Zine Collective</title>
+    <script src="https://cdn.jsdelivr.net/npm/replaywebpage@2.0.0/ui.js"></script>
+    <link href="./assets/styles.css" rel="stylesheet"/>
+    <link rel="shortcut icon" href="./assets/stanford_up_favicon.png">
+    <link rel="apple-touch-icon" href="./assets/stanford_up_favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    <header>
+      <div class="heading">
+        <div class="title">Blackberry Zine Collective</div>
+        <div class="author">Didi Cook-Creek, Kennedy McDaniel, and momo a.h. mullings</div>
+        <span class="subtitle">Web Archive</span>
+      </div>
+      <div class="container"><span class="logo"><img src="./assets/bqda-logo.svg"></span><span class="colophon"><img src="./assets/stanford_up_logo.svg" width="50" height="50"></span></div>
+    </header>
+    <replay-web-page
+      coll="bzc"
+      config='{"fuzzy": [["(https?://.+)[?]path=.*", "$1"], ["(https?://.+)\\.\\d+", "$1"]], "liveRedirectOnNotFound": false}'
+      replayBase="./replay/"
+      deepLink="true"
+      source="https://replayweb.page/?source=file%3A%2F%2Fblackberry-zine-collective.wacz#view=pages"
+      liveRedirectOnNotFound="true"
+      url="https://www.instagram.com/blackberryzinecollective/"
+      ts="20240801141900">
+    </replay-web-page>
+  </body>
+</html>
